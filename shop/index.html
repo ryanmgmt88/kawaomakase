@@ -13,9 +13,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Kawa Omakase Shop | Sushi &amp; Sashimi Pickup Requests</title>
-  <meta name="description" content="Request sushi boxes, sashimi boxes, and party platters from Kawa Omakase for pickup in the East Village. Order requests are confirmed directly by the restaurant.">
-  <meta name="keywords" content="Kawa Omakase shop, sushi box pickup, sashimi box pickup, party platter request, East Village sushi pickup">
+  <title>Kawa Omakase Shop | Gift Cards &amp; Sushi Pickup</title>
+  <meta name="description" content="Buy digital gift cards or request sushi boxes, sashimi boxes, and party platters for pickup at Kawa Omakase in the East Village.">
+  <meta name="keywords" content="Kawa Omakase gift cards, Kawa Omakase shop, sushi box pickup, sashimi box pickup, party platter request, East Village sushi pickup">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="author" content="Kawa Omakase">
   <meta name="theme-color" content="#111111">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kawa Omakase">
   <meta property="og:title" content="Kawa Omakase Shop | Sushi &amp; Sashimi Pickup Requests">
-  <meta property="og:description" content="Request sushi boxes, sashimi boxes, and party platters from Kawa Omakase for pickup in the East Village.">
+  <meta property="og:description" content="Buy digital gift cards or request sushi boxes, sashimi boxes, and party platters from Kawa Omakase in the East Village.">
   <meta property="og:url" content="https://kawaomakase.com/shop/">
   <meta property="og:image" content="https://kawaomakase.com/images/gallery-1.jpg">
   <meta property="og:image:alt" content="Sushi from Kawa Omakase in the East Village">
@@ -38,8 +38,8 @@
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kawa Omakase Shop | Pickup Requests">
-  <meta name="twitter:description" content="Request sushi boxes, sashimi boxes, and party platters from Kawa Omakase.">
+  <meta name="twitter:title" content="Kawa Omakase Shop | Gift Cards &amp; Pickup">
+  <meta name="twitter:description" content="Buy digital gift cards or request sushi boxes, sashimi boxes, and party platters from Kawa Omakase.">
   <meta name="twitter:image" content="https://kawaomakase.com/images/gallery-1.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,7 +85,7 @@
     .inspection-link a:hover,.inspection-link a:focus-visible{color:#6f562b}
 
     .products{max-width:var(--max);margin:0 auto;padding:14px 18px 36px}
-    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
     .product-card{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;min-width:0}
     .product-photo{aspect-ratio:1.18/1;background:linear-gradient(135deg,#f6f3ed,#fff);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:var(--muted)}
     .product-photo span{font-size:11px;letter-spacing:.18em;text-transform:uppercase}
@@ -98,10 +98,13 @@
     .order-button,.send-button,.secondary-link{width:100%;border:1px solid #111;background:#111;color:#fff;min-height:50px;padding:14px 18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-align:center}
     .order-button:hover,.send-button:hover,.secondary-link:hover{background:#333}
 
-    .egift{margin-top:18px;padding:16px 18px;max-width:650px;border:1px solid var(--gold);background:var(--soft);display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap}
-    .egift .secondary-link{display:inline-flex;align-items:center;justify-content:center;width:auto;max-width:100%}
-    .egift .secondary-link:focus-visible{outline:2px solid #6f562b;outline-offset:3px}
-    .egift p{font-size:13px;line-height:1.55;color:var(--muted);margin:0}
+    #gift-cards{scroll-margin-top:150px}
+    .gift-photo{background:linear-gradient(135deg,#141414,#302b22);padding:20px}
+    .gift-card-visual{width:100%;max-width:330px;aspect-ratio:1.6;border:1px solid var(--gold);background:#171717;color:#fff;box-shadow:0 12px 28px #0006;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px}
+    .gift-card-visual strong{font-family:"EB Garamond",serif;font-size:clamp(16px,1.7vw,24px);font-weight:500;letter-spacing:.12em;line-height:1.2}
+    .gift-card-visual span{font-size:10px;letter-spacing:.2em;color:#d5bc8c;margin-top:12px}
+    .product-info .secondary-link{display:flex;align-items:center;justify-content:center;margin-top:auto}
+    .secondary-link:focus-visible{outline:2px solid #6f562b;outline-offset:3px}
     .event-handoff,.pickup-info,.faq-section{max-width:var(--max);margin:0 auto;padding:28px 18px;border-top:1px solid var(--line)}
     .handoff-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;background:var(--soft);border:1px solid var(--line);padding:22px}
     .handoff-inner h2,.pickup-info h2,.faq-section h2{font-family:"EB Garamond",serif;font-size:27px;font-weight:500;line-height:1.15;margin:0 0 8px}
@@ -185,7 +188,6 @@
         <li><a href="/menu/">Menu</a></li>
         <li><a href="/events/">Events</a></li>
         <li><a href="/shop/" class="active" aria-current="page">Shop</a></li>
-        <li><a href="/gift-cards/">Gift Cards</a></li>
         <li><a href="/#gallery">Gallery</a></li>
         <li><a href="/#info">Info</a></li>
         <li><a class="reserve" href="https://resy.com/cities/new-york-ny/venues/kawa-omakase" target="_blank" rel="noopener noreferrer" aria-label="Reserve a table at Kawa Omakase on Resy">Reserve</a></li>
@@ -196,18 +198,24 @@
 
 <main>
   <section class="shop-header" aria-labelledby="shop-heading">
-    <p class="kicker">Pickup Menu</p>
+    
     <h1 id="shop-heading">KAWA SHOP</h1>
-    <p class="sub">Sushi &amp; sashimi prepared for pickup in the East Village.</p>
-    <div class="egift">
-      <a class="secondary-link" href="https://app.squareup.com/gift/MLV7SDFKWYDCY/order" aria-describedby="egift-print-note">Buy an eGift card</a>
-      <p id="egift-print-note">Email it to yourself if you&rsquo;d like to print it.</p>
-    </div>
+    <p class="sub">Digital gift cards and sushi &amp; sashimi for pickup in the East Village.</p>
     <p class="inspection-link">NYC Restaurant Health Inspection Results: <a href="https://a816-health.nyc.gov/ABCEatsRestaurants" target="_blank" rel="noopener noreferrer">View inspection grades on ABCEats</a></p>
   </section>
 
   <section class="products" aria-label="Kawa shop products">
     <div class="product-grid">
+      <article class="product-card" id="gift-cards">
+        <div class="product-photo gift-photo" aria-hidden="true">
+          <div class="gift-card-visual"><strong>KAWA OMAKASE</strong><span>Gift Card</span></div>
+        </div>
+        <div class="product-info">
+          <h2>Gift Card</h2>
+          <p>Give the gift of omakase. Send an eGift card by email, or email it to yourself to print.</p>
+          <a class="secondary-link" href="https://app.squareup.com/gift/MLV7SDFKWYDCY/order">Buy an eGift Card</a>
+        </div>
+      </article>
       <article class="product-card">
         <!-- OWNER INPUT NEEDED: Add verified Kawa product photo and final price for Sushi Box. -->
         <div class="product-photo" role="img" aria-label="Future Sushi Box product photo placeholder">
@@ -345,7 +353,6 @@
     <a href="/menu/">Menu</a>
     <a href="/events/">Events</a>
     <a href="/shop/">Shop</a>
-    <a href="/gift-cards/">Gift Cards</a>
     <a href="https://a816-health.nyc.gov/ABCEatsRestaurants" target="_blank" rel="noopener noreferrer">NYC Health Inspection Results</a>
     <a href="/blog/">Journal</a>
   </nav>
